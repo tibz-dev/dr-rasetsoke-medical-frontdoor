@@ -1,20 +1,38 @@
 # Dr Rasetsoke Medical & Wellness Centre
 
-A custom Angular website for Dr Rasetsoke Medical & Wellness Centre.
+A custom Angular 21 medical-practice website with an editorial visual direction and a modular standalone-component architecture.
 
-## Development
+## Local development
 
-This project uses Angular standalone components with a modular page and section structure. Each component keeps its TypeScript, HTML template and SCSS styles in separate files.
-
-## Local setup
+Requirements: Node.js compatible with Angular 21 and npm.
 
 ```bash
 npm install
-ng serve
+npm start
 ```
 
-## Project status
+Create a production build with:
 
-The application is being built locally first. No Vercel project or deployment is configured yet.
+```bash
+npm run build
+```
 
-Practice-specific details, clinical credentials, opening hours and contact information must be confirmed before publication. Do not publish invented details.
+## Structure
+
+- `src/app/core/services` — shared content and application services.
+- `src/app/shared/components` — site-wide header and footer.
+- `src/app/pages` — route-level pages and homepage sections.
+- `src/app/models` — strongly typed content models.
+- `src/app/data` — content kept separately from presentation.
+
+Each Angular component has separate TypeScript, HTML and SCSS files.
+
+## Content integrity
+
+Doctor profiles, qualifications, registration numbers, practice address, opening hours, contact details and service availability must be supplied and verified by the practice before publication. News is not fabricated, and health-journal content requires appropriate clinical review.
+
+The patient portal is a placeholder only. No appointment booking or patient-data processing is implemented.
+
+## Deployment
+
+This project is being developed locally first. It is not connected to Vercel.
