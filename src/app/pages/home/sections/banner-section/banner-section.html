@@ -1,0 +1,1 @@
+@for (banner of banners; track banner.id) { <aside class="notice-banner"><div><span>{{banner.eyebrow}}</span><strong>{{banner.title}}</strong><p>{{banner.message}}</p></div>@if (banner.linkLabel && banner.linkUrl) { <a [href]="banner.linkUrl">{{banner.linkLabel}} <b>↗</b></a> }</aside> }
