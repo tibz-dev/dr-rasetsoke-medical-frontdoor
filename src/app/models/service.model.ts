@@ -1,0 +1,1 @@
+export interface MedicalService { id: string; title: string; summary: string; description: string; icon: string; featured?: boolean; }
