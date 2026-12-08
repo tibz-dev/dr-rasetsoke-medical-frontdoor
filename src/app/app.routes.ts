@@ -6,5 +6,10 @@ export const routes: Routes = [
  { path: 'doctors', loadComponent: () => import('./pages/doctors/doctors').then((m) => m.DoctorsPage), title: 'Our Team | Dr Rasetsoke' },
  { path: 'gallery', loadComponent: () => import('./pages/gallery/gallery').then((m) => m.GalleryPage), title: 'Gallery | Dr Rasetsoke' },
  { path: 'faqs', loadComponent: () => import('./pages/faqs/faqs').then((m) => m.FaqsPage), title: 'FAQs | Dr Rasetsoke' },
+ { path: 'news', loadComponent: () => import('./pages/news/news').then((m) => m.NewsPage), title: 'News | Dr Rasetsoke' },
+ { path: 'health-journal', loadComponent: () => import('./pages/blog/blog').then((m) => m.BlogPage), title: 'Health Journal | Dr Rasetsoke' },
+ { path: 'careers', loadComponent: () => import('./pages/careers/careers').then((m) => m.CareersPage), title: 'Careers | Dr Rasetsoke' },
+ { path: 'contact', loadComponent: () => import('./pages/contact/contact').then((m) => m.ContactPage), title: 'Contact | Dr Rasetsoke' },
+ { path: 'patient-portal', loadComponent: () => import('./pages/patient-portal/patient-portal').then((m) => m.PatientPortal), title: 'Patient Portal | Dr Rasetsoke' },
  { path: '**', redirectTo: '' }
 ];
