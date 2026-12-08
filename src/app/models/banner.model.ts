@@ -1,0 +1,1 @@
+export interface SiteBanner { id: string; eyebrow: string; title: string; message: string; linkLabel?: string; linkUrl?: string; active: boolean; }
