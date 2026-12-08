@@ -1,0 +1,2 @@
+import { SiteBanner } from '../models/banner.model';
+export const banners: SiteBanner[] = [{ id: 'welcome', eyebrow: 'A NEW WAY TO CONNECT', title: 'A practice built around people.', message: 'We are preparing our online home. Practice information and patient services will be added as they are confirmed.', linkLabel: 'Get in touch', linkUrl: '#contact', active: true }];
