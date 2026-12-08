@@ -1,0 +1,1 @@
+export interface Doctor { id: string; name: string; role: string; qualifications: string[]; registrationNumber?: string; biography: string; imageUrl?: string; }
